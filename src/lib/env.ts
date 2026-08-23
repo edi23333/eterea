@@ -14,6 +14,11 @@ export function isSupabaseConfigured() {
   return Boolean(url && anonKey);
 }
 
+export function isAdminSupabaseConfigured() {
+  const { url } = getPublicSupabaseEnv();
+  return Boolean(url && getServiceRoleKey());
+}
+
 export function getServiceRoleKey() {
   return readEnv("SUPABASE_SERVICE_ROLE_KEY");
 }

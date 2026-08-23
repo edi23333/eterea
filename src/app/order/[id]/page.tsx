@@ -1,7 +1,10 @@
 import { notFound } from "next/navigation";
 import { Button } from "@/components/ui/Button";
 import { formatPrice, shortOrderId } from "@/lib/format";
+import { isAdminSupabaseConfigured } from "@/lib/env";
 import { getOrderById } from "@/lib/orders";
+
+export const dynamic = "force-dynamic";
 
 export const metadata = {
   title: "Order confirmation",
@@ -14,6 +17,10 @@ export default async function OrderConfirmationPage({
   params: Promise<{ id: string }>;
   searchParams: Promise<{ token?: string }>;
 }) {
+  if (!isAdminSupabaseConfigured()) {
+    notFound();
+  }
+
   const { id } = await params;
   const { token } = await searchParams;
 

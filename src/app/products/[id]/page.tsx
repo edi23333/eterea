@@ -5,6 +5,8 @@ import { SetupNotice } from "@/components/ui/SetupNotice";
 import { isSupabaseConfigured } from "@/lib/env";
 import { getProductById } from "@/lib/products";
 
+export const dynamic = "force-dynamic";
+
 export async function generateMetadata({
   params,
 }: {

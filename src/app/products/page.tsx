@@ -5,6 +5,8 @@ import { isSupabaseConfigured } from "@/lib/env";
 import { getCategories, getProducts } from "@/lib/products";
 import type { Product } from "@/lib/types";
 
+export const dynamic = "force-dynamic";
+
 export const metadata = {
   title: "Shop",
 };

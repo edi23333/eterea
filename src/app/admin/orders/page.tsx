@@ -1,6 +1,10 @@
 import { OrdersTable } from "@/components/admin/OrdersTable";
+import { SetupNotice } from "@/components/ui/SetupNotice";
 import { getAdminSession } from "@/lib/auth/admin";
+import { isAdminSupabaseConfigured } from "@/lib/env";
 import { getOrders } from "@/lib/orders";
+
+export const dynamic = "force-dynamic";
 
 export const metadata = {
   title: "Admin orders",
@@ -11,6 +15,10 @@ export default async function AdminOrdersPage() {
 
   if (!isAdmin) {
     return null;
+  }
+
+  if (!isAdminSupabaseConfigured()) {
+    return <SetupNotice message="Admin Supabase keys are not configured." />;
   }
 
   const orders = await getOrders();
