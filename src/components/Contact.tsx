@@ -41,7 +41,7 @@ export function Contact() {
             <Button
               href={site.instagramUrl}
               target="_blank"
-              rel="noreferrer"
+              rel="noopener noreferrer"
               className="w-full sm:w-auto"
             >
               <InstagramIcon className="mr-2 h-4 w-4" />

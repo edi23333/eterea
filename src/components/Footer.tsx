@@ -1,15 +1,6 @@
-"use client";
-
-import { usePathname } from "next/navigation";
 import { navLinks, site } from "@/data/site";
 
 export function Footer() {
-  const pathname = usePathname();
-
-  if (pathname.startsWith("/admin")) {
-    return null;
-  }
-
   return (
     <footer className="border-t border-ink/8 bg-cream">
       <div className="mx-auto grid max-w-6xl gap-12 px-5 py-16 md:grid-cols-3 md:px-8">
@@ -52,7 +43,7 @@ export function Footer() {
             <a
               href={site.instagramUrl}
               target="_blank"
-              rel="noreferrer"
+              rel="noopener noreferrer"
               className="transition-colors duration-300 hover:text-ink"
             >
               {site.instagramHandle}
@@ -61,7 +52,7 @@ export function Footer() {
         </div>
       </div>
       <div className="border-t border-ink/8 px-5 py-5 text-center text-xs tracking-[0.08em] text-muted">
-        © 2026 Eterea. Sva prava zadržana.
+        © {new Date().getFullYear()} Eterea. Sva prava zadržana.
       </div>
     </footer>
   );

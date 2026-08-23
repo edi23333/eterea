@@ -2,14 +2,12 @@
 
 import Image from "next/image";
 import Link from "next/link";
-import { usePathname } from "next/navigation";
 import { Menu, X } from "lucide-react";
 import { useEffect, useState } from "react";
 import { Button } from "@/components/ui/Button";
 import { navLinks, site } from "@/data/site";
 
 export function Navbar() {
-  const pathname = usePathname();
   const [open, setOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
 
@@ -27,10 +25,6 @@ export function Navbar() {
     };
   }, [open]);
 
-  if (pathname.startsWith("/admin")) {
-    return null;
-  }
-
   return (
     <header
       className={`sticky top-0 z-50 transition-all duration-500 ${
@@ -40,7 +34,7 @@ export function Navbar() {
       }`}
     >
       <div className="mx-auto flex max-w-6xl items-center justify-between px-5 py-3.5 md:px-8">
-        <Link href="#pocetna" className="shrink-0" onClick={() => setOpen(false)}>
+        <Link href="/" className="shrink-0" onClick={() => setOpen(false)}>
           <Image
             src={site.logo}
             alt="ETEREA – Masaža & Hidžama"

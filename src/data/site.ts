@@ -3,6 +3,8 @@ export const site = {
   tagline: "Masaža & Hidžama",
   logo: "/images/eterea2.png",
   headline: "Dodir koji vraća ravnotežu.",
+  description:
+    "Masaža i hidžama u Eterei — miran prostor za odmor, njegu tijela i vraćanje ravnoteže.",
   phoneDisplay: "+387 62 683 245",
   phoneHref: "tel:+38762683245",
   instagramHandle: "@eterea.relax",
