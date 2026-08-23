@@ -38,12 +38,12 @@ export function About() {
             <div className="mt-6 max-w-xl space-y-5 text-base leading-8 text-muted">
               <p>
                 U Eterei vrijeme usporava. Dolazite u prostor stvoren za odmor, nježnu
-                brigu o tijelu i trenutke u kojima ništa ne treba žuriti.
+                brigu o tijelu i trenutke u kojima se ne treba žuriti.
               </p>
               <p>
                 Svakom gostu pristupamo individualno — pažljivo slušamo, prilagođavamo
                 ritam tretmana i čuvamo mirnu, čistu atmosferu u kojoj se lako
-                opustiti.
+                opušta.
               </p>
               <p>
                 Profesionalnost nam je u tihim detaljima: toplini dočeka, urednom
